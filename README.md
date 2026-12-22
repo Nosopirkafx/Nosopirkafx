@@ -1,5 +1,5 @@
 <div align="center"><a href="https://github.com/nosopirkafx">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=32&duration=2500&pause=1000&color=00FF88&center=true&vCenter=true&width=650&height=60&lines=%3E+nosopirkafx_" alt="nosopirkafx" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=32&duration=2500&pause=1000&color=00FF88&center=true&vCenter=true&width=650&height=60&lines=%3E+nosopirkafx_" alt="nFx" />
 </a><img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=15&duration=2200&pause=900&color=39FF88&center=true&vCenter=true&width=700&height=35&lines=building+random+stuff;scripts+%26+automation;small+apps+%26+tools" alt="Introduction" /><br><img src="https://komarev.com/ghpvc/?username=nosopirkafx&label=PROFILE+VIEWS&color=00b86b&style=flat-square" alt="Profile views" /></div>Toolkit
 
 <p>
